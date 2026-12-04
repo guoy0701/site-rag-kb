@@ -1,0 +1,4 @@
+[
+ {"name": "示例：官网价格页", "url": "https://example.com/price.html", "every_min": 30},
+ {"name": "示例：公告页", "url": "https://example.com/notice.html", "every_min": 120}
+]
